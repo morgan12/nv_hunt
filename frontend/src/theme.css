@@ -1,0 +1,35 @@
+/* Sagebrush dusk: dark forest UI, copper/gold accents */
+
+:root {
+  --bg: #1a2420;
+  --bg-mid: #24332c;
+  --bg-deep: #101714;
+  --ink: #f3eee4;
+  --muted: #a3b0a6;
+  --panel: #1e2c27;
+  --panel-raised: #263832;
+  --line: #3e534a;
+  --accent: #d4893a;
+  --accent-bright: #e8c468;
+  --accent-soft: #31463d;
+  --tan: #c9a066;
+  --brown: #8b5e3c;
+  --error: #e07a6a;
+  --error-ink: #f5cfc8;
+  --error-border: #9a4e44;
+  --error-bg: #3a2422;
+  --row-alt: rgba(95, 184, 154, 0.08);
+  --row-hover: rgba(212, 137, 58, 0.16);
+  --shadow: 0 16px 40px rgba(8, 12, 10, 0.5);
+
+  color: var(--ink);
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 0% 0%, rgba(95, 184, 154, 0.14) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 40% at 100% 0%, rgba(212, 137, 58, 0.1) 0%, transparent 50%),
+    var(--bg);
+}
+
+.theme-hero-surface {
+  background: linear-gradient(180deg, var(--panel-raised), var(--panel));
+}
